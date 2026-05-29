@@ -207,7 +207,7 @@ openai_dive = { version = "1.2.3", features = ["stream"] }
 dotenvy = "0.15.7"
 minijinja-embed = "2.2.0"
 flate2 = "1.0.26"
-tar = "0.4.38"
+tar = "0.4.46"
 ureq = "2.6.2"
 zip = "2.2.1"
 
