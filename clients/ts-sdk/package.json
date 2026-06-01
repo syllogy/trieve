@@ -56,6 +56,6 @@
     "typedoc-plugin-mdn-links": "^3.2.9",
     "typedoc-plugin-merge-modules": "^6.0.0",
     "typescript": "^5.5.4",
-    "vitest": "^2.0.5"
+    "vitest": "^4.1.0"
   }
 }
