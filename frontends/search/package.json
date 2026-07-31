@@ -16,7 +16,7 @@
     "@nozbe/microfuzz": "^1.0.0",
     "@sentry/browser": "^7.110.0",
     "@solidjs/router": "^0.13.1",
-    "sanitize-html": "^2.11.0",
+    "sanitize-html": "^2.17.5",
     "shared": "*",
     "solid-headless": "^0.13.1",
     "solid-icons": "^1.0.4",
